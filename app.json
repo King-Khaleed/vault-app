@@ -7,6 +7,7 @@
     "icon": "./assets/images/icon.png",
     "scheme": "vault",
     "userInterfaceStyle": "automatic",
+    "backgroundColor": "#0A0A0F",
     "newArchEnabled": true,
     "ios": {
       "supportsTablet": true
@@ -16,10 +17,12 @@
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
         "backgroundImage": "./assets/images/android-icon-background.png",
-        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+        "monochromeImage": "./assets/images/android-icon-monochrome.png",
+        "package": "com.vault.financeapp"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.anonymous_dev.vault"
     },
     "web": {
       "output": "static",
@@ -43,6 +46,12 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "dcbd5870-84fb-4e4c-9888-beda38de8fdf"
+      }
     }
   }
 }
